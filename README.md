@@ -26,13 +26,11 @@ Designed for seamless integration with LLMs, AI agents, and IDEs including **Ant
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/demo.mp4
-
-> 📹 **Demo Video**: [Watch / Download demo.mp4](demo.mp4)
-
 <p align="center">
-  <video src="demo.mp4" controls="controls" width="100%" alt="Selenium MCP Server Demo"></video>
+  <video src="https://github.com/AbyvargheseMandapathel/Selenium-MCP-Server/raw/main/demo.mp4" controls="controls" width="100%"></video>
 </p>
+
+https://github.com/AbyvargheseMandapathel/Selenium-MCP-Server/raw/main/demo.mp4
 
 ---
 
