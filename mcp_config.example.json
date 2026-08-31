@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "selenium": {
+      "command": "node",
+      "args": ["c:/Users/ABY/Desktop/project/selenium - mcp/dist/index.js"],
+      "env": {
+        "SELENIUM_HEADLESS": "false",
+        "SELENIUM_BROWSER": "chrome"
+      }
+    }
+  }
+}

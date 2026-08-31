@@ -1,0 +1,52 @@
+{
+  "name": "selenium-mcp-server",
+  "version": "1.0.0",
+  "description": "Production-ready Model Context Protocol (MCP) server for Selenium WebDriver browser automation over stdio",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "selenium-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test:smoke": "node scripts/smoke-test.js",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "selenium",
+    "webdriver",
+    "browser-automation",
+    "chromedriver",
+    "geckodriver",
+    "edgedriver",
+    "stdio",
+    "ai",
+    "llm",
+    "agentic-ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "selenium-webdriver": "^4.29.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "@types/selenium-webdriver": "^4.1.28",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
