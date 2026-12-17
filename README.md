@@ -265,3 +265,31 @@ selenium - mcp/
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** TypeScript
+- **Key dependencies:** @modelcontextprotocol/sdk, selenium-webdriver, zod
+- **Last updated:** 2026-08-31
+- **License:** MIT License
+
+### Project structure
+
+- `.env.example`
+- `.gitignore`
+- `LICENSE`
+- `demo.mp4`
+- `mcp_config.example.json`
+- `package-lock.json`
+- `package.json`
+- `scripts/`
+- `src/`
+- `tsconfig.json`
+
+### Getting started
+
+```bash
+npm install
+npm start
+```
